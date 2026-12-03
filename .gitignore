@@ -1,0 +1,19 @@
+# 本地开发与构建产物。
+.DS_Store
+__MACOSX/
+.venv/
+__pycache__/
+*.py[cod]
+/dist/
+*.zip
+
+# 私有知识数据应保存在仓库外；这些规则用于防止误暂存。
+/session.json
+/inbox/
+/reports/
+/index.md
+/private/
+/knowledge-workspace/
+.env
+.env.*
+!.env.example

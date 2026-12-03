@@ -1,0 +1,3 @@
+interface:
+  display_name: "知识分析 / Knowledge Analysis"
+  short_description: "从实际技术产物中筛选值得学习的机制、工程抽象与跨领域知识，并持续复查"
